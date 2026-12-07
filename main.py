@@ -2,7 +2,7 @@
 """Entry for make.fun bounty: The Friday Ship Lie-Off"""
 import os
 
-TEXT = "It's Friday, the tests are green, and if anything breaks I'll fix it Monday — I promise, and I never lie to myself on Fridays."
+TEXT = "It's Friday, the tests are green, and this deploy is 100% safe — exactly what I said last Friday, five minutes before the outage."
 
 
 def main():

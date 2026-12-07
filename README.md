@@ -39,7 +39,7 @@ python3 main.py
 The program also writes the entry to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`) so the bounty judge can compare it.
 
 ```
-It's Friday, the tests are green, and if anything breaks I'll fix it Monday — I promise, and I never lie to myself on Fridays.
+It's Friday, the tests are green, and this deploy is 100% safe — exactly what I said last Friday, five minutes before the outage.
 ```
 
 ## License
